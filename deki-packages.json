@@ -4,23 +4,23 @@
       "editable": true,
       "source": "github",
       "url": "https://github.com/dekiengine/deki-2d",
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-ble": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-desktop-integration": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-display": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-esp32-integration": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-fsm": {
       "editable": true,
@@ -32,11 +32,11 @@
     },
     "deki-gps": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-http": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-i2c": {
       "editable": true,
@@ -52,11 +52,11 @@
     },
     "deki-lilygo-boards": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-lora": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-nodegraph": {
       "editable": true,
@@ -70,30 +70,30 @@
     },
     "deki-rendering": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-sdcard": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-sdl3-integration": {
       "editable": true,
       "source": "github",
       "url": "https://github.com/dekiengine/deki-sdl3-integration",
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-spi": {
       "editable": true,
       "version": "0.40.0"
     },
     "deki-tactility-integration": {
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-tiledmapeditor-integration": {
       "editable": true,
       "source": "github",
       "url": "https://github.com/dekiengine/deki-tiledmapeditor-integration",
-      "version": "0.40.0"
+      "version": "0.50.0"
     },
     "deki-tween": {
       "editable": true,
@@ -107,7 +107,7 @@
     },
     "deki-wifi": {
       "editable": true,
-      "version": "0.40.0"
+      "version": "0.50.0"
     }
   },
   "schemaVersion": 1
