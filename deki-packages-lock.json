@@ -15,6 +15,17 @@
       "source": "github",
       "url": "https://github.com/dekiengine/deki-2d"
     },
+    "deki-audio": {
+      "commit": "6f2a55cabd119fac67370733f8a2d1516e845b3d",
+      "description": "Audio playback peripheral interface with MAX98357 (I²S) backend",
+      "displayName": "Audio",
+      "installedVersion": "0.50.0",
+      "name": "dekiengine/deki-audio",
+      "packageType": "deki_package",
+      "resolvedBy": "deki-lilygo-boards",
+      "source": "custom",
+      "url": "https://github.com/dekiengine/deki-audio"
+    },
     "deki-ble": {
       "description": "Bluetooth Low Energy interface: scanning, advertising, GATT server, connections",
       "displayName": "BLE (abstract)",
@@ -37,7 +48,7 @@
     "deki-display": {
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "displayName": "Display",
-      "installedVersion": "0.50.0",
+      "installedVersion": "0.50.1",
       "name": "dekiengine/deki-display",
       "packageType": "deki_package",
       "requires": [
@@ -162,7 +173,9 @@
         "deki-gpio",
         "deki-sdcard",
         "deki-gps",
-        "deki-lora"
+        "deki-lora",
+        "deki-audio",
+        "deki-i2s"
       ],
       "source": "custom",
       "url": "https://github.com/dekiengine/deki-lilygo-boards"
@@ -204,7 +217,7 @@
     "deki-rendering": {
       "description": "Core rendering system with camera and renderer components",
       "displayName": "Rendering",
-      "installedVersion": "0.50.0",
+      "installedVersion": "0.50.1",
       "name": "deki-rendering",
       "packageType": "deki_package",
       "resolvedBy": "deki-2d",
