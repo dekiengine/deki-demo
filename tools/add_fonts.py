@@ -8,7 +8,8 @@ import uuid
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from deki_guid import font_variant  # noqa: E402  (the engine's deterministic GUIDs)
+# The engine's deterministic GUIDs.
+from deki_guid import font_variant  # noqa: E402
 
 SRC = os.path.join(ROOT, "..", "deki-editor", "resources", "fonts")
 FONTS = {

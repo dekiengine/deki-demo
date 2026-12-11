@@ -1,0 +1,573 @@
+{
+  "formatVersion": 1,
+  "objects": [
+    {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "clearColor": "#0B0E16FF",
+                "clearEveryFrame": true,
+                "farPlane": 100.0,
+                "fieldOfView": 60.0,
+                "nearPlane": 0.10000000149011612,
+                "orthoHeight": 15.0,
+                "pixelPerfect": false,
+                "projection": "Orthographic"
+              },
+              "type": "DekiRendering::CameraComponent"
+            }
+          ],
+          "id": 1001,
+          "name": "Camera",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "alphaMode": "Blend",
+                "angle": 1.5707963705062866,
+                "centerX": 0.5,
+                "centerY": 0.5,
+                "ditherMode": "None",
+                "ditherScale": 1,
+                "gradientType": "Linear",
+                "height": 24.0,
+                "ignoreClip": false,
+                "pixelSnap": true,
+                "radius": 0.5,
+                "sortingOrder": 0,
+                "stop1Color": "#0B0E16FF",
+                "stop1Position": 0.0,
+                "stop2Color": "#0B0E16FF",
+                "stop2Position": 1.0,
+                "stop3Color": "#1D2747FF",
+                "stop3Position": 0.7799999713897705,
+                "stop4Color": "#26335AFF",
+                "stop4Position": 1.0,
+                "stopCount": 2,
+                "tileHeight": 0.0,
+                "tileMode": "None",
+                "tileWidth": 0.0,
+                "width": 48.0
+              },
+              "type": "Deki2D::GradientComponent"
+            }
+          ],
+          "id": 1002,
+          "name": "Background",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "align": "Left",
+                "alphaMode": "Blend",
+                "color": "#EEF1F7FF",
+                "decorationColor": "#000000FF",
+                "font": {
+                  "guid": "3f359ef0-6f4a-9192-b52b-c435f4f27e28",
+                  "source": "d74ff9f2-c643-44e9-a8c8-58dbee324d61"
+                },
+                "fontSize": 18,
+                "height": 1.375,
+                "ignoreClip": false,
+                "pixelScale": 1,
+                "pixelSnap": true,
+                "sortingOrder": 10,
+                "text": "Credits",
+                "verticalAlign": "CapCenter",
+                "width": 15.0
+              },
+              "type": "Deki2D::TextComponent"
+            },
+            {
+              "properties": {
+                "anchor": "TopLeft",
+                "offsetX": 10.25,
+                "offsetY": -1.1875
+              },
+              "type": "Deki::ScreenAnchor"
+            }
+          ],
+          "id": 1003,
+          "name": "Title",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "align": "Left",
+                "alphaMode": "Blend",
+                "color": "#8A93A6FF",
+                "decorationColor": "#000000FF",
+                "font": {
+                  "guid": "097188fb-283b-ee60-d4a7-6418d87c5b80",
+                  "source": "31e1d123-aff2-48db-bb38-aecad841cd37"
+                },
+                "fontSize": 11,
+                "height": 0.875,
+                "ignoreClip": false,
+                "pixelScale": 1,
+                "pixelSnap": true,
+                "sortingOrder": 10,
+                "text": "Who made what",
+                "verticalAlign": "CapCenter",
+                "width": 15.0
+              },
+              "type": "Deki2D::TextComponent"
+            },
+            {
+              "properties": {
+                "anchor": "TopLeft",
+                "offsetX": 10.25,
+                "offsetY": -2.1875
+              },
+              "type": "Deki::ScreenAnchor"
+            }
+          ],
+          "id": 1004,
+          "name": "Subtitle",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": false,
+              "children": [],
+              "components": [
+                {
+                  "properties": {
+                    "alphaMode": "Blend",
+                    "angle": 1.5707963705062866,
+                    "centerX": 0.5,
+                    "centerY": 0.5,
+                    "ditherMode": "None",
+                    "ditherScale": 1,
+                    "gradientType": "Linear",
+                    "height": 7.5,
+                    "ignoreClip": false,
+                    "pixelSnap": true,
+                    "radius": 0.5,
+                    "sortingOrder": 29,
+                    "stop1Color": "#151A26FF",
+                    "stop1Position": 0.0,
+                    "stop2Color": "#151A26FF",
+                    "stop2Position": 1.0,
+                    "stop3Color": "#151A26FF",
+                    "stop3Position": 1.0,
+                    "stop4Color": "#151A26FF",
+                    "stop4Position": 1.0,
+                    "stopCount": 2,
+                    "tileHeight": 0.0,
+                    "tileMode": "None",
+                    "tileWidth": 0.0,
+                    "width": 2.25
+                  },
+                  "type": "Deki2D::GradientComponent"
+                }
+              ],
+              "id": 1015,
+              "name": "Bar",
+              "transform": {
+                "rotation": 0.0,
+                "scaleX": 1.0,
+                "scaleY": 1.0,
+                "x": 0.0,
+                "y": 0.0
+              }
+            },
+            {
+              "active": true,
+              "children": [],
+              "components": [
+                {
+                  "properties": {
+                    "alphaMode": "Blend",
+                    "flipHorizontal": false,
+                    "flipVertical": false,
+                    "height": 0.875,
+                    "ignoreClip": false,
+                    "pixelSnap": true,
+                    "renderMode": "Normal",
+                    "sortingOrder": 31,
+                    "sprite": "5d60dc72-ab7a-4115-bf6a-b5ee4c521ed2",
+                    "tintColor": "#EEF1F7FF",
+                    "width": 0.875
+                  },
+                  "type": "Deki2D::SpriteComponent"
+                }
+              ],
+              "id": 1006,
+              "name": "Icon",
+              "transform": {
+                "rotation": 0.0,
+                "scaleX": 1.0,
+                "scaleY": 1.0,
+                "x": -0.0625,
+                "y": 0.0
+              }
+            }
+          ],
+          "components": [
+            {
+              "properties": {
+                "alphaMode": "Blend",
+                "flipHorizontal": false,
+                "flipVertical": false,
+                "height": 1.625,
+                "ignoreClip": false,
+                "pixelSnap": true,
+                "renderMode": "Normal",
+                "sortingOrder": 30,
+                "sprite": "aa3992bc-c943-41eb-bc98-8b8b265ea76e",
+                "tintColor": "#1D2333FF",
+                "width": 1.625
+              },
+              "type": "Deki2D::SpriteComponent"
+            },
+            {
+              "properties": {
+                "consumeInput": true,
+                "height": 2.25,
+                "paddingBottom": 0.0,
+                "paddingLeft": 0.5,
+                "paddingRight": 0.0,
+                "paddingTop": 0.625,
+                "width": 2.25
+              },
+              "type": "DekiInput::InputCollider"
+            },
+            {
+              "properties": {
+                "inputCollider": {
+                  "id": 1005,
+                  "typeId": 2540046954
+                },
+                "isEnabled": true,
+                "state": "Normal"
+              },
+              "type": "Deki2D::ButtonComponent"
+            },
+            {
+              "properties": {
+                "button": {
+                  "id": 1005,
+                  "typeId": 174604303
+                },
+                "disabledColor": "#12151DFF",
+                "disabledSprite": "",
+                "hoveredColor": "#2A3247FF",
+                "hoveredSprite": "",
+                "normalColor": "#1D2333FF",
+                "normalSprite": "",
+                "pressedColor": "#10131CFF",
+                "pressedSprite": "",
+                "sprite": {
+                  "id": 1005,
+                  "typeId": 1473191416
+                },
+                "transition": "ColorTint"
+              },
+              "type": "Deki2D::ButtonStyleComponent"
+            },
+            {
+              "properties": {
+                "scene": "c2d75c6e-a3d0-415c-99eb-6e2a135b81f6"
+              },
+              "type": "SceneLink"
+            },
+            {
+              "properties": {
+                "anchor": "TopLeft",
+                "offsetX": 1.5625,
+                "offsetY": -1.6875
+              },
+              "type": "Deki::ScreenAnchor"
+            }
+          ],
+          "id": 1005,
+          "name": "Back",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "alphaMode": "Blend",
+                "flipHorizontal": false,
+                "flipVertical": false,
+                "height": 9.375,
+                "ignoreClip": false,
+                "pixelSnap": true,
+                "renderMode": "NineSlice",
+                "sortingOrder": 4,
+                "sprite": "b6f5c38a-33c1-4635-8ed9-8a3dfbd2b9cf",
+                "tintColor": "#151A26FF",
+                "width": 18.5
+              },
+              "type": "Deki2D::SpriteComponent"
+            }
+          ],
+          "id": 1009,
+          "name": "Box",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": -1.25
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "align": "Left",
+                "alphaMode": "Blend",
+                "color": "#8A93A6FF",
+                "decorationColor": "#000000FF",
+                "font": {
+                  "guid": "9613ffcc-49c3-1260-8afe-cc266271e56e",
+                  "source": "bd65f66a-e783-4e7a-bbdf-d169b1cdd76e"
+                },
+                "fontSize": 11,
+                "height": 7.0,
+                "ignoreClip": false,
+                "pixelScale": 1,
+                "pixelSnap": true,
+                "sortingOrder": 10,
+                "text": "Sprites\nIcons\nFonts\nMade by\n\nEngine\nLicence",
+                "verticalAlign": "Top",
+                "width": 3.5
+              },
+              "type": "Deki2D::TextComponent"
+            }
+          ],
+          "id": 1020,
+          "name": "Labels",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": -6.5,
+            "y": -1.75
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "align": "Left",
+                "alphaMode": "Blend",
+                "color": "#EEF1F7FF",
+                "decorationColor": "#000000FF",
+                "font": {
+                  "guid": "9613ffcc-49c3-1260-8afe-cc266271e56e",
+                  "source": "bd65f66a-e783-4e7a-bbdf-d169b1cdd76e"
+                },
+                "fontSize": 11,
+                "height": 7.0,
+                "ignoreClip": false,
+                "pixelScale": 1,
+                "pixelSnap": true,
+                "sortingOrder": 10,
+                "text": "Pixel Platformer by Kenney (CC0)\nTabler Icons by Pawel Kuna (MIT)\nInter, JetBrains Mono (OFL 1.1)\nKirbyrawr, with AI assistance:\ninterface art, scenes and code\nDeki, github.com/dekiengine\nApache 2.0; more in CREDITS.md",
+                "verticalAlign": "Top",
+                "width": 13.5
+              },
+              "type": "Deki2D::TextComponent"
+            }
+          ],
+          "id": 1021,
+          "name": "Credits",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 2.0,
+            "y": -1.75
+          }
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": false,
+              "children": [],
+              "components": [
+                {
+                  "properties": {
+                    "alphaMode": "Blend",
+                    "flipHorizontal": false,
+                    "flipVertical": false,
+                    "height": 0.0,
+                    "ignoreClip": true,
+                    "pixelSnap": true,
+                    "renderMode": "Normal",
+                    "sortingOrder": 1000,
+                    "sprite": "33363f7a-2739-450c-9025-920ee1892f43",
+                    "tintColor": "#FFFFFFFF",
+                    "width": 0.0
+                  },
+                  "type": "Deki2D::SpriteComponent"
+                }
+              ],
+              "id": 1012,
+              "name": "Arrow",
+              "transform": {
+                "rotation": 0.0,
+                "scaleX": 1.0,
+                "scaleY": 1.0,
+                "x": 0.40625,
+                "y": -0.46875
+              }
+            }
+          ],
+          "components": [
+            {
+              "properties": {
+                "source": "Trackball"
+              },
+              "type": "PointerCursor"
+            }
+          ],
+          "id": 1011,
+          "name": "Pointer",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "align": "Right",
+                "alphaMode": "Blend",
+                "color": "#566074FF",
+                "decorationColor": "#000000FF",
+                "font": {
+                  "guid": "961400cc-49c3-1413-8afe-cc266271e56e",
+                  "source": "bd65f66a-e783-4e7a-bbdf-d169b1cdd76e"
+                },
+                "fontSize": 10,
+                "height": 0.75,
+                "ignoreClip": false,
+                "pixelScale": 1,
+                "pixelSnap": true,
+                "sortingOrder": 900,
+                "text": "-- fps",
+                "verticalAlign": "CapCenter",
+                "width": 6.875
+              },
+              "type": "Deki2D::TextComponent"
+            },
+            {
+              "properties": {
+                "anchor": "TopRight",
+                "offsetX": -4.3125,
+                "offsetY": -1.25
+              },
+              "type": "Deki::ScreenAnchor"
+            },
+            {
+              "properties": {
+                "showTimes": true
+              },
+              "type": "FpsReadout"
+            }
+          ],
+          "id": 1013,
+          "name": "Fps",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      "components": [
+        {
+          "properties": {
+            "back": {
+              "id": 1005,
+              "typeId": 2540046954
+            },
+            "gap": 0.5,
+            "minCapHeight": 0.001,
+            "minTouchSize": 0.009,
+            "smallScreenHeight": 0.03
+          },
+          "type": "SmallScreenLayout"
+        }
+      ],
+      "id": 1000,
+      "name": "Root",
+      "transform": {
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  ]
+}

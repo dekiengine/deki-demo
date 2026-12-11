@@ -18,20 +18,34 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPRITES = os.path.join(ROOT, "assets", "sprites")
 TABLER = os.path.join(ROOT, "..", "deki-editor", "resources", "fonts", "tabler-icons.ttf")
-SS = 8  # supersampling
+# supersampling
+SS = 8
 
 ICONS = {
-    "meadow": 0xEF01,     # tree
-    "ui": 0xEA03,         # adjustments
-    "widgets": 0xEB3F,    # toggle-right
-    "effects": 0xF6D7,    # sparkles
-    "logic": 0xF5D4,      # binary-tree
-    "gps": 0xEAE8,        # map-pin
-    "lora": 0xF094,       # antenna
-    "trackball": 0xEFB1,  # circle-dot
-    "keyboard": 0xEBD6,   # keyboard
-    "back": 0xEA60,       # chevron-left
-    "gear": 0xEB20,       # settings
+    # tree
+    "meadow": 0xEF01,
+    # adjustments
+    "ui": 0xEA03,
+    # toggle-right
+    "widgets": 0xEB3F,
+    # sparkles
+    "effects": 0xF6D7,
+    # binary-tree
+    "logic": 0xF5D4,
+    # map-pin
+    "gps": 0xEAE8,
+    # antenna
+    "lora": 0xF094,
+    # circle-dot
+    "trackball": 0xEFB1,
+    # keyboard
+    "keyboard": 0xEBD6,
+    # chevron-left
+    "back": 0xEA60,
+    # info-circle, the menu's way to the credits
+    "info": 0xEAC5,
+    # settings
+    "gear": 0xEB20,
 }
 
 
@@ -106,7 +120,8 @@ def orb(d):
     px = img.load()
     c = (n - 1) / 2
     r = n / 2 - SS * 0.5
-    lx, ly = -0.45, -0.55  # light from the upper left
+    # light from the upper left
+    lx, ly = -0.45, -0.55
     for y in range(n):
         for x in range(n):
             dx, dy = (x - c) / r, (y - c) / r
@@ -168,10 +183,10 @@ def main():
     save(rounded(24, 24, 7), "ui/button.png", (8, 8, 8, 8))
     for d in (24, 34):
         save(circle(d), f"ui/circle{d}.png")
-    # Icons: launcher tiles at 18 px, the back chevron at 14.
+    # Icons: launcher tiles at 18 px, the back chevron and the info button at 14.
     for name, code in ICONS.items():
-        if name == "back":
-            save(icon(code, 14), "icons/back.png")
+        if name in ("back", "info"):
+            save(icon(code, 14), f"icons/{name}.png")
         elif name != "gear":
             save(icon(code, 18), f"icons/{name}.png")
     # The demo's own sprites, redrawn in place (same GUIDs).

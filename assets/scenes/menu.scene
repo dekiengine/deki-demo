@@ -1811,6 +1811,128 @@
           "active": true,
           "children": [
             {
+              "active": true,
+              "children": [],
+              "components": [
+                {
+                  "properties": {
+                    "alphaMode": "Blend",
+                    "flipHorizontal": false,
+                    "flipVertical": false,
+                    "height": 0.875,
+                    "ignoreClip": false,
+                    "pixelSnap": true,
+                    "renderMode": "Normal",
+                    "sortingOrder": 31,
+                    "sprite": "5feb03cb-4b61-4694-8182-f876cc038a9d",
+                    "tintColor": "#EEF1F7FF",
+                    "width": 0.875
+                  },
+                  "type": "Deki2D::SpriteComponent"
+                }
+              ],
+              "id": 6678,
+              "name": "Icon",
+              "transform": {
+                "rotation": 0.0,
+                "scaleX": 1.0,
+                "scaleY": 1.0,
+                "x": 0.0,
+                "y": 0.0
+              }
+            }
+          ],
+          "components": [
+            {
+              "properties": {
+                "alphaMode": "Blend",
+                "flipHorizontal": false,
+                "flipVertical": false,
+                "height": 1.625,
+                "ignoreClip": false,
+                "pixelSnap": true,
+                "renderMode": "Normal",
+                "sortingOrder": 30,
+                "sprite": "aa3992bc-c943-41eb-bc98-8b8b265ea76e",
+                "tintColor": "#1D2333FF",
+                "width": 1.625
+              },
+              "type": "Deki2D::SpriteComponent"
+            },
+            {
+              "properties": {
+                "consumeInput": true,
+                "height": 2.25,
+                "paddingBottom": 0.0,
+                "paddingLeft": 0.0,
+                "paddingRight": 0.0,
+                "paddingTop": 0.0,
+                "width": 2.25
+              },
+              "type": "DekiInput::InputCollider"
+            },
+            {
+              "properties": {
+                "inputCollider": {
+                  "id": 6677,
+                  "typeId": 2540046954
+                },
+                "isEnabled": true,
+                "state": "Normal"
+              },
+              "type": "Deki2D::ButtonComponent"
+            },
+            {
+              "properties": {
+                "button": {
+                  "id": 6677,
+                  "typeId": 174604303
+                },
+                "disabledColor": "#12151DFF",
+                "disabledSprite": "",
+                "hoveredColor": "#2A3247FF",
+                "hoveredSprite": "",
+                "normalColor": "#1D2333FF",
+                "normalSprite": "",
+                "pressedColor": "#10131CFF",
+                "pressedSprite": "",
+                "sprite": {
+                  "id": 6677,
+                  "typeId": 1473191416
+                },
+                "transition": "ColorTint"
+              },
+              "type": "Deki2D::ButtonStyleComponent"
+            },
+            {
+              "properties": {
+                "scene": "6ef2527b-ab98-426f-ba46-438d835a01d6"
+              },
+              "type": "SceneLink"
+            },
+            {
+              "properties": {
+                "anchor": "TopRight",
+                "offsetX": -3.25,
+                "offsetY": -2.75
+              },
+              "type": "Deki::ScreenAnchor"
+            }
+          ],
+          "id": 6677,
+          "name": "Credits",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [
+            {
               "active": false,
               "children": [],
               "components": [

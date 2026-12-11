@@ -18,7 +18,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCENES = os.path.join(ROOT, "assets", "scenes")
-BASE = "0a2359f"  # the scenes before this restyle
+# The scenes before this restyle
+BASE = "0a2359f"
 
 # ---------------------------------------------------------------------------
 # Design tokens
@@ -32,7 +33,8 @@ TEXT = "#EEF1F7FF"
 MUTED = "#8A93A6FF"
 FAINT = "#566074FF"
 ACCENT = "#3BC3FFFF"
-INK = "#07121AFF"  # text on a bright fill
+# Text on a bright fill
+INK = "#07121AFF"
 
 CATEGORY = {
     "Meadow": "#34D399",
@@ -45,7 +47,8 @@ CATEGORY = {
     "Keyboard": "#60A5FA",
 }
 
-PX = 1 / 16  # metres per pixel at the project's 16 px per metre
+# Metres per pixel at the project's 16 px per metre
+PX = 1 / 16
 
 
 def px(v):
@@ -305,7 +308,8 @@ def menu():
 def ui():
     sc = Scene("ui")
     chrome(sc, "UI toolkit", "Buttons, a roller and type")
-    content_y = -20  # px, the middle of the area under the header
+    # Px, the middle of the area under the header
+    content_y = -20
 
     # Buttons: a column of pills on the left.
     bw, bh = 116, 26
