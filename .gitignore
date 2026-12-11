@@ -14,3 +14,15 @@ packages/deki-*/
 
 # Asset export for device builds (DekiEditor --export). Regenerated on demand.
 storage/
+
+# Builds, logs and crash dumps
+build/
+bin/
+*.log
+*.dmp
+
+# Local secrets and OS files
+.env
+.env.*
+Thumbs.db
+.DS_Store
