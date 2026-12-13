@@ -3,6 +3,8 @@
 #include "GradientComponent.h"
 #include "InputCollider.h"
 
+#include <deki/Object.h>
+
 #include <algorithm>
 
 namespace
