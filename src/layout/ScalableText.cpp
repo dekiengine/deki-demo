@@ -34,7 +34,6 @@ ScalableText ScalableText::Save(Deki::Object& object, Deki2D::TextComponent& tex
         .pixelScale = text.pixelScale,
         .x = object.GetX(),
         .y = object.GetY(),
-        .laidOut = {},
         .fontGuid = text.font.guid,
         .font = text.GetFont(),
     };

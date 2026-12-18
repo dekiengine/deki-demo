@@ -76,7 +76,7 @@ private:
         int32_t pixelScale = 1;
         // The font size variant it was authored with, and that variant's size
         // (0 when unknown).
-        std::string fontGuid;
+        std::string fontGuid{};
         int fontSize = 0;
         float colliderW = 0.0f;
         float colliderH = 0.0f;

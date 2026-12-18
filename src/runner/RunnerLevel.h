@@ -30,11 +30,11 @@ public:
 
     struct Pools
     {
-        std::vector<Deki::Object*> obstacles;
-        std::vector<Deki::Object*> decorations;
-        std::vector<Platform> platforms;
-        std::vector<Deki::Object*> coins;
-        std::vector<Deki::Object*> flyers;
+        std::vector<Deki::Object*> obstacles{};
+        std::vector<Deki::Object*> decorations{};
+        std::vector<Platform> platforms{};
+        std::vector<Deki::Object*> coins{};
+        std::vector<Deki::Object*> flyers{};
     };
 
     // Takes the pools, all parked. The player stands at `groundY`; the first

@@ -23,9 +23,9 @@ struct ScalableText
     float x = 0.0f;
     float y = 0.0f;
     // The text it was last laid out for.
-    std::string laidOut;
+    std::string laidOut{};
     // The font size variant it was authored with, whatever is drawn now.
-    std::string fontGuid;
+    std::string fontGuid{};
     const Deki2D::BitmapFont* font = nullptr;
     // That variant's size: -1 until looked up, 0 when unknown.
     int fontSize = -1;
