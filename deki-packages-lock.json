@@ -48,7 +48,7 @@
     "deki-display": {
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "displayName": "Display",
-      "installedVersion": "0.70.0",
+      "installedVersion": "0.71.0",
       "name": "dekiengine/deki-display",
       "packageType": "deki_package",
       "requires": [
@@ -64,7 +64,7 @@
     "deki-esp32-integration": {
       "description": "ESP32 memory, filesystem, serial, and SD card providers",
       "displayName": "ESP32 Integration",
-      "installedVersion": "0.70.0",
+      "installedVersion": "0.71.0",
       "name": "dekiengine/deki-esp32-integration",
       "packageType": "deki_package",
       "requires": [
@@ -217,7 +217,7 @@
     "deki-rendering": {
       "description": "Core rendering system with camera and renderer components",
       "displayName": "Rendering",
-      "installedVersion": "0.70.0",
+      "installedVersion": "0.71.0",
       "name": "deki-rendering",
       "packageType": "deki_package",
       "resolvedBy": "deki-2d",

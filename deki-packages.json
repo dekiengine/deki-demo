@@ -16,11 +16,11 @@
     },
     "deki-display": {
       "editable": true,
-      "version": "0.70.0"
+      "version": "0.71.0"
     },
     "deki-esp32-integration": {
       "editable": true,
-      "version": "0.70.0"
+      "version": "0.71.0"
     },
     "deki-fsm": {
       "editable": true,
@@ -70,7 +70,7 @@
     },
     "deki-rendering": {
       "editable": true,
-      "version": "0.70.0"
+      "version": "0.71.0"
     },
     "deki-sdcard": {
       "editable": true,
