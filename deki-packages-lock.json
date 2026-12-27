@@ -152,7 +152,7 @@
     "deki-input": {
       "description": "Input handling and collision detection",
       "displayName": "Input",
-      "installedVersion": "0.70.0",
+      "installedVersion": "0.71.1",
       "name": "deki-input",
       "packageType": "deki_package",
       "resolvedBy": "deki-2d",
