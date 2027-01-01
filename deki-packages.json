@@ -70,7 +70,7 @@
     },
     "deki-rendering": {
       "editable": true,
-      "version": "0.72.0"
+      "version": "0.72.2"
     },
     "deki-sdcard": {
       "editable": true,
@@ -80,7 +80,7 @@
       "editable": true,
       "source": "github",
       "url": "https://github.com/dekiengine/deki-sdl3-integration",
-      "version": "0.72.0"
+      "version": "0.72.2"
     },
     "deki-spi": {
       "editable": true,

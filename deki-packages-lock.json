@@ -219,7 +219,7 @@
     "deki-rendering": {
       "description": "Core rendering system with camera and renderer components",
       "displayName": "Rendering",
-      "installedVersion": "0.72.0",
+      "installedVersion": "0.72.2",
       "name": "deki-rendering",
       "packageType": "deki_package",
       "resolvedBy": "deki-2d",
@@ -239,7 +239,7 @@
     "deki-sdl3-integration": {
       "description": "SDL3 display, input, and filesystem integration",
       "displayName": "SDL3",
-      "installedVersion": "0.72.0",
+      "installedVersion": "0.72.2",
       "name": "deki-sdl3-integration",
       "packageType": "deki_package",
       "requires": [
